@@ -3,7 +3,7 @@ FROM mcr.microsoft.com/devcontainers/java:25
 # renovate: datasource=github-releases depName=paulscherrerinstitute/scicat-cli
 ARG SCICAT_CLI_VERSION=3.1.0
 # renovate: datasource=node-version depName=node versioning=node
-ARG NODE_VERSION=26.13
+ARG NODE_VERSION=26.14
 ENV NVM_DIR="/usr/local/share/nvm"
 
 RUN mkdir --parents --mode=777 /rocrate/archive /rocrate/extract
